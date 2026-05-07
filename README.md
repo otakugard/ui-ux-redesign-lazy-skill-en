@@ -2,7 +2,7 @@
 
 A zero-compromise, architect-grade protocol for reshaping complex B2B SaaS interfaces. This repository contains the "Lazy Skill" toolkit, engineered to guide LLM agents through a highly disciplined, multi-round convergence workflow aimed at noise reduction, spatial constraint, and data-density optimization.
 
-## 쟌 Philosophy
+## ◾️ Philosophy
 When designing heavy enterprise applications, standard UI patterns break down. Horizontal space depletes, forms become overwhelmingly noisy, and navigation depth causes cognitive overload.
 
 The **UI/UX Redesign Lazy Skill** forces the AI into a "stoic" design paradigm, prioritizing:
@@ -10,7 +10,7 @@ The **UI/UX Redesign Lazy Skill** forces the AI into a "stoic" design paradigm, 
 - **Dimensional Reduction**: Immersive drill-downs and inline mutually exclusive accordions to flatten deep navigation.
 - **High-Density Silence**: Borderless forms, progressive disclosure, and monospace log constraints.
 
-## 🣨 Workflow Architecture
+## ◾️ Workflow Architecture
 
 This skill implements a rigorous `00-interactive-guide-skills.md` master protocol that binds the AI to a non-negotiable process:
 
@@ -18,7 +18,7 @@ This skill implements a rigorous `00-interactive-guide-skills.md` master protoco
 2. **Phase 1-R: Macro to Micro Convergence** - The AI runs a series of highly constrained Q&A rounds. Every question maps out options, trade-offs, and an architect-level recommendation.
 3. **Phase R+1: Self-Acceptance** - The AI silently reviews its own output against an anti-laziness checklist to ensure zero placeholder code and no business context leakage.
 
-## 💂 protocols
+## ◾️ protocols
 - `01-spatial-architecture-and-container-rules.md`
 - `02-deep-hierarchy-navigation-reduction.md`
 - `03-high-density-data-entry-patterns.md`
@@ -26,7 +26,7 @@ This skill implements a rigorous `00-interactive-guide-skills.md` master protoco
 - `05-master-detail-layout-framework.md`
 
 
-## 🖀 Usage (Gemini CLI)
+## ◾️ Usage (Gemini CLI)
 Add this folder to your Gemini CLI skills directory.
 Trigger it by explicitly typing the core activation phrase and using Plan Mode to optimize quota:
 ```bash
