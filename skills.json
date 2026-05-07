@@ -1,0 +1,17 @@
+{
+  "name": "ui-ux-redesign-lazy-skill-en",
+  "version": "1.0.0",
+  "description": "A stoic, architect-grade protocol for reshaping complex B2B SaaS interfaces. Enforces spatial isolation, navigation reduction, and high-density silence.",
+  "author": "Architecture Distillation",
+  "skills": [
+    {
+      "name": "ui-ux-redesign-lazy-skill-en",
+      "description": "Core trigger word: 'Lazy UI Redesign'. Activated exclusively when the user explicitly mentions this phrase.",
+      "path": "./SKILL.md",
+      "entrypoint": "./SKILL.md"
+    }
+  ],
+  "scripts": {
+    "setup:routing": "python3 scripts/setup-quota-routing.py"
+  }
+}
