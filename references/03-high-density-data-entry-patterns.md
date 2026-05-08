@@ -1,25 +1,31 @@
-# Skill 03: High-Density Data Entry Patterns
+# High-Density Components & Data Entry (Skill 03)
 
 ## Core Responsibility
-When handling data-dense interactive zones involving massive key-value pairs, environment variables, or dynamic array configurations, the AI agent invokes this skill to erase visual noise from traditional forms, pushing an extremely restrained, spreadsheet-like paradigm.
+Define minimalist, high-efficiency interactive controllers and form standards to ensure a distraction-free data entry process.
 
-## Distillation Directives
+## Component Standards
+### 1. Buttons
+- **Standard Button (Primary Action)**: `h-8 text-xs font-medium px-4 shadow-none`.
+- **Micro Button (Micro Action)**: `h-7 px-3 text-[10px]` or even smaller `h-5 px-2 text-[9px]`.
+- **Ghost Button**: `variant="ghost" h-7 text-muted-foreground hover:text-foreground`.
 
-### 1. Implicit Borderless UI
-- **Review & Execute**: For dense, repeating form inputs, forcibly strip all enclosing rectangular borders in their static resting state.
-- **Mapping**: Input containers default to transparent backgrounds, revealing only text labels and an ultra-thin bottom baseline. This drastically increases the global signal-to-noise ratio.
+### 2. Form Inputs
+- **Standard Input**: `h-8 text-xs bg-transparent border-border rounded-md shadow-none`.
+- **Search Bar**: `pl-8 h-8 text-xs` with a left-aligned icon.
+- **Switch**: Defaults to `scale-90` or `scale-75` (micro) to maintain a lightweight visual profile.
 
-### 2. Progressive Reveal on Hover
-- **Review & Execute**: Implement intent-capture for borderless elements.
-- **Mapping**: Dynamically inject subtle background highlights and expose secondary action components (drag handles, delete buttons) only when the cursor hovers over a specific data row. Maintain absolute silence in the default state.
+### 3. Indicators & Feedback
+- **Micro Badges**: `h-5 text-[10px] px-1.5 rounded-full`.
+- **Status Dots**: `size-2 rounded-full` (physical origin).
+- **Dirty Indicators**: Add a `*` after labels or show a silent `size-1.5` update dot on the right.
 
-### 3. Zero-Emission Drag & Drop
-- **Review & Execute**: Strictly prohibit Gaussian blurs or outer glows on elements during drag-and-drop interactions.
-- **Mapping**: Transition dragged entities to a semi-transparent state (opacity adjustment) with a fine, monochromatic border. Indicate the target insertion gap solely through a thin, solid indicator line.
+## Entry Logic
 
-### 4. Long-String Grid Constraints
-- **Review & Execute**: Entities containing massive character counts (keys, long text configs) must never trigger auto-height wrapping that breaks the container.
-- **Mapping**: Enforce strict CSS single-line truncation (ellipsis). For deep editing or full review, trigger an in-place micro code block using a monospace font below the item, preventing the overall layout from tearing.
+### 1. Interaction Friction
+- **Destructive Actions**: Isolate using physical distance (e.g., `mt-8`).
+- **Double Confirmation**: Destructive operations must be bound to a confirmation popover.
 
-## 10-Question Convergence Focus (Example Directions)
-Focus questions on hover hit-target rules for progressive reveal, character percentage thresholds for long text truncation, and pixel-level height/color parameters for drag indicator lines.
+### 2. Progressive Disclosure
+- **Hidden by Default**: Advanced options and secondary fields are collapsed.
+- **On-Demand Visibility**: Use compact collapsibles or popovers for low-frequency actions to avoid overwhelming users with long forms.
+- **Inline Editing**: Prefer in-place editing or floating layers to minimize page jumps.

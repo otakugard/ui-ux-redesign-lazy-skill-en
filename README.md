@@ -1,46 +1,53 @@
 # UI/UX Redesign Lazy Skill
 
-A zero-compromise, architect-grade protocol for reshaping complex B2B SaaS interfaces. This repository contains the "Lazy Skill" toolkit, engineered to guide LLM agents through a highly disciplined, multi-round convergence workflow aimed at noise reduction, spatial constraint, and data-density optimization.
+![](https://img.shields.io/badge/version-v0.1.0--alpha-orange)
+![](https://img.shields.io/badge/license-Unlicense-blue)
+![](https://img.shields.io/github/stars/otakugard/ui-ux-redesign-lazy-skill-en?style=social)
+![](https://img.shields.io/github/forks/otakugard/ui-ux-redesign-lazy-skill-en?style=social)
+![](https://img.shields.io/github/last-commit/otakugard/ui-ux-redesign-lazy-skill-en?color=green)
+![](https://img.shields.io/github/issues/otakugard/ui-ux-redesign-lazy-skill-en?color=yellow)
 
-## ◾️ Philosophy
-When designing heavy enterprise applications, standard UI patterns break down. Horizontal space depletes, forms become overwhelmingly noisy, and navigation depth causes cognitive overload.
+B2B SaaS interfaces often collapse under their own complexity—deep nesting, horizontal sprawl, and noisy forms. This toolkit is a disciplined protocol for AI Agents to build high-density enterprise UIs that actually work. 
 
-The **UI/UX Redesign Lazy Skill** forces the AI into a "stoic" design paradigm, prioritizing:
-- **Spatial Isolation**: Strict max-widths, zero-shadow elevation, and "Box-in-Box" topologies.
-- **Dimensional Reduction**: Immersive drill-downs and inline mutually exclusive accordions to flatten deep navigation.
-- **High-Density Silence**: Borderless forms, progressive disclosure, and monospace log constraints.
+It moves away from "generic UX" and towards a stoic, architect-grade design system.
 
-## ◾️ Workflow Architecture
+**Proven in Production**: These protocols are used in the development of [Memoh](https://github.com/memohai/Memoh). (This skill is an independent toolkit; it does not represent or endorse the Memoh project.)
 
-This skill implements a rigorous `00-interactive-guide-skills.md` master protocol that binds the AI to a non-negotiable process:
+## Key Features
 
-1. **Phase 0: Requirement & Round Calibration** - The AI intercepts execution to ask for wireframes/code and requests the exact number of convergence rounds.
-2. **Phase 1-R: Macro to Micro Convergence** - The AI runs a series of highly constrained Q&A rounds. Every question maps out options, trade-offs, and an architect-level recommendation.
-3. **Phase R+1: Self-Acceptance** - The AI silently reviews its own output against an anti-laziness checklist to ensure zero placeholder code and no business context leakage.
+- **Spatial Constraint**: No more fluid stretching. We lock layouts to tight breakpoints, kill shadows, and use 1px borders with tonal shifts to create depth.
+- **Hierarchy Reduction**: We flatten L4+ nested systems using immersive drill-downs and mutex accordions to recover horizontal space.
+- **High-Density Inputs**: A "borderless-until-hover" paradigm that makes massive configuration sets breathable.
+- **Dual-Model Relay**: Includes a script to automatically route Gemini CLI "Thinking" phases to Pro and "Execution" phases to Flash, cutting quota usage without sacrificing quality.
 
-## ◾️ protocols
-- `01-spatial-architecture-and-container-rules.md`
-- `02-deep-hierarchy-navigation-reduction.md`
-- `03-high-density-data-entry-patterns.md`
-- `04-diagnostic-feedback-and-log-rendering.md`
-- `05-master-detail-layout-framework.md`
+## The Workflow
 
+We don't let the AI guess. It follows a strict feedback loop:
 
-## ◾️ Usage (Gemini CLI)
-Add this folder to your Gemini CLI skills directory.
-Trigger it by explicitly typing the core activation phrase and using Plan Mode to optimize quota:
-```bash
-gemini --plan "Start Lazy UI Redesign"
-````
-## 🤖 Gemini CLI Integration
-This folder includes a `skills.json` registry file for seamless Gemini CLI indexing and remote pulling.
-It also provides a Python script to automatically configure your `~/.gemini/settings.json` for **Plan Mode auto-routing**, saving massive quota by using `gemini-3.1-pro` for deep thinking/design and `gemini-3.0-flash` for high-volume code execution.
+1. **Alignment (Phase 0)**: The agent stops and asks for your wireframes and the number of feedback rounds you want.
+2. **Convergence (Phases 1-R)**: From macro architecture to micro atoms. Each round presents 10+ decision points with pros, cons, and expert recommendations.
+3. **Audit (Phase R+1)**: A final self-check to ensure zero placeholders and total compliance with design tokens.
 
-**To setup auto-routing:**
-```bash
-./scripts/setup-quota-routing.py
-```
+## Protocols
+- `01-Spatial Architecture`: Borders, typography, and container rules.
+- `02-Hierarchy Optimization`: Flattening nested navigation.
+- `03-Data Entry Patterns`: Minimalist controller standards.
+- `04-Diagnostic Feedback`: Clean logs and async state rendering.
+- `05-Master-Detail Framework`: Scale-locked dual-column layouts.
 
-## 📄 License
-This project is released into the **Public Domain** ([The Unlicense](LICENSE)).
-You are free to copy, modify, publish, use, compile, sell, or distribute this software and its architecture patterns for any purpose, commercial or non-commercial, without attribution.
+## Usage
+
+**Prerequisite**: This toolkit is built for **shadcn/ui**. You'll need it set up in your project for these patterns to work.
+
+1. Add this folder to your Gemini CLI skills.
+2. Trigger it in Plan Mode:
+   ```bash
+   gemini --plan "Start Lazy Redesign Skill"
+   ```
+3. Enable auto-routing to save quota:
+   ```bash
+   ./scripts/setup-quota-routing.py
+   ```
+
+## License
+Public domain ([The Unlicense](LICENSE)). No strings attached.

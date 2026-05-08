@@ -1,22 +1,36 @@
 ---
 name: ui-ux-redesign-lazy-skill-en
-description: "Core trigger word: 'Lazy UI Redesign'. Activated exclusively when the user explicitly mentions this phrase. Implements a highly constrained, top-tier design protocol for B2B SaaS interfaces, spatial architecture, and navigation reduction."
+description: "Trigger word: 'Lazy Redesign Skill'. Activate only when explicitly mentioned. Optimized for B2B SaaS high-density interfaces, spatial architecture, and navigation. Do not use for standard workflows."
 ---
 
-# Lazy UI Redesign Skill
+# UI/UX Redesign Lazy Skill
 
-## Core Activation Protocol
-This skill crystallizes the architectural constraints of complex B2B SaaS systems. When triggered, shift immediately to a high signal-to-noise ratio design philosophy and strictly enforce the interactive patterns defined in `00-interactive-guide-skills.md`.
+This skill builds high-density enterprise UI solutions. It enforces the **Atomic Design System 2.0** framework to ensure consistent logic and visual flow across the application.
 
-### Mandatory Rules
-1. **Explicit Trigger Check**: Do not apply any rules from this skill unless the user's prompt explicitly invokes "Lazy UI Redesign".
-2. **Protocol First**: Upon activation, your first task is to read and execute "Phase 0: Request Requirements and Define Convergence Rounds" from [00-interactive-guide-skills.md](references/00-interactive-guide-skills.md).
-3. **Architectural Convergence**: Load the corresponding reference modules based on the scenario:
-   - Global containers and spatial rules: [01-spatial-architecture-and-container-rules.md](references/01-spatial-architecture-and-container-rules.md)
-   - Navigation reduction and hierarchy drill-down: [02-deep-hierarchy-navigation-reduction.md](references/02-deep-hierarchy-navigation-reduction.md)
-   - Borderless high-density data entry: [03-high-density-data-entry-patterns.md](references/03-high-density-data-entry-patterns.md)
-   - Diagnostic logging and state feedback: [04-diagnostic-feedback-and-log-rendering.md](references/04-diagnostic-feedback-and-log-rendering.md)
-   - Master-detail topology and anchor management: [05-master-detail-layout-framework.md](references/05-master-detail-layout-framework.md)
+## Design Philosophy
+- **System Standards**: Spacing and colors prioritize function, providing stability in complex business scenarios.
+- **Industrial Layout**: Minimal animation. Uses 1px borders and background contrast to create visual order.
+- **High-Density Bento Grid**: Uses nested layouts to maximize information density on a single screen.
+- **Progressive Disclosure**: Hides non-essential settings by default. Uses collapsibles or drill-downs to show content only when needed, reducing cognitive load.
 
-## Interaction Loop
-You must maintain the loop: `Deep Thinking <think>` -> `Execute constrained questioning per macro to micro rounds (with pros/cons and custom input option)` -> `Suspend and wait`. Never skip directly to the final solution; you must strictly follow the specified number of rounds.
+## Foundations
+Align with these standards before modifying any code:
+- **Typography Hierarchy**: Follow the L1-L5 gradient (e.g., headers: `text-sm font-semibold`, metadata: `text-[9px]`).
+- **Border Semantics**: Distinguish between container boundaries (100%), separators (50%), and internal units (40%).
+- **Radius Standards**: A four-tier rounding system ranging from layout containers (`lg`) to functional buttons (`md`).
+
+## Activation Protocol
+1. **Trigger Check**: Apply only if the prompt includes "Lazy Redesign Skill".
+2. **Standards First**: Prioritize internal style constants (Foundations) and reference modules.
+3. **Architecture Choice**:
+   - Foundations & Single-Column: [references/01-spatial-architecture-and-container-rules.md](references/01-spatial-architecture-and-container-rules.md)
+   - Navigation & High-Density Entry: [references/03-high-density-data-entry-patterns.md](references/03-high-density-data-entry-patterns.md)
+   - Master-Detail Layout: [references/05-master-detail-layout-framework.md](references/05-master-detail-layout-framework.md)
+   - Support Refs: 00 (Workflow), 02 (Reduction), 04 (Feedback).
+
+## Execution Loop
+Follow these steps:
+1. Log thinking process (`<think>`)
+2. Confirm foundational styles
+3. Propose architectural changes
+4. Deliver pixel-perfect code
