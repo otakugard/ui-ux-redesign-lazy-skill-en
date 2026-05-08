@@ -11,7 +11,7 @@ B2B SaaS interfaces often collapse under their own complexity—deep nesting, ho
 
 It moves away from "generic UX" and towards a stoic, architect-grade design system.
 
-**Real-world tested**: This UI/UX workflow engine is currently powering the production interface of [Memoh](https://github.com/memohai/Memoh). (This toolkit is an independent resource; not an official endorsement by the project.)
+**Real-World Tested**: This UI/UX workflow engine is currently powering the production interface of [Memoh](https://github.com/memohai/Memoh). (This toolkit is an independent resource; not an official endorsement by the project.)
 
 ## Key Features
 
