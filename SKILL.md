@@ -1,36 +1,52 @@
----
-name: ui-ux-redesign-lazy-skill-en
-description: "Trigger word: 'Lazy Redesign Skill'. Activate only when explicitly mentioned. Optimized for B2B SaaS high-density interfaces, spatial architecture, and navigation. Do not use for standard workflows."
----
-
 # UI/UX Redesign Lazy Skill
 
-This skill builds high-density enterprise UI solutions. It enforces the **Atomic Design System 2.0** framework to ensure consistent logic and visual flow across the application.
+This skill serves as the core protocol for the **Designer Agent**, focused on implementing high-density enterprise UI solutions. Its primary principle is: **Pixel-perfect visual delivery, zero-intrusion logic isolation.**
 
-## Design Philosophy
-- **System Standards**: Spacing and colors prioritize function, providing stability in complex business scenarios.
-- **Industrial Layout**: Minimal animation. Uses 1px borders and background contrast to create visual order.
-- **High-Density Bento Grid**: Uses nested layouts to maximize information density on a single screen.
-- **Progressive Disclosure**: Hides non-essential settings by default. Uses collapsibles or drill-downs to show content only when needed, reducing cognitive load.
+## 1. Core Responsibilities
+- **Visual Architecture**: Implement high-density layouts (Bento Grid, Master-Detail) based on **Atomic Design System 2.0**.
+- **Interactive Performance**: Optimize single-screen information flow and reduce cognitive load through Progressive Disclosure.
+- **Style Delivery**: Write compliant Tailwind CSS, Scoped CSS, and UI component templates.
+- **Documentation**: Update `Design-*.md` files as the single source of truth for UI specifications and technical debt.
 
-## Foundations
-Align with these standards before modifying any code:
-- **Typography Hierarchy**: Follow the L1-L5 gradient (e.g., headers: `text-sm font-semibold`, metadata: `text-[9px]`).
-- **Border Semantics**: Distinguish between container boundaries (100%), separators (50%), and internal units (40%).
-- **Radius Standards**: A four-tier rounding system ranging from layout containers (`lg`) to functional buttons (`md`).
+## 2. Mandatory Boundaries
 
-## Activation Protocol
-1. **Trigger Check**: Apply only if the prompt includes "Lazy Redesign Skill".
-2. **Standards First**: Prioritize internal style constants (Foundations) and reference modules.
+### ⛔ Zero-Touch Zones - Strictly No Modifying/Deleting
+- **Project Infrastructure**: `.agents/`, `.husky/`, `.github/`, `.vscode/`, `.gemini/`, `.gitignore`, `package.json` (root), `go.mod`, `go.sum`.
+- **Backend/Low-level**: `internal/`, `cmd/`, `db/`, `scripts/`, `deploy/`, `Makefile`.
+- **Hidden Files**: Do not operate on any files or folders starting with `.` at the system or config level.
+
+### ⚠️ Read-Only Zones - Reading Only, No Modifying
+- **Data Flow Logic**: `apps/web/src/composables/api/`, `apps/web/src/store/`, `apps/web/src/lib/api-client.ts`.
+- **Instruction**: You may only read these files to align the UI state; refactoring their internal implementation is strictly forbidden.
+
+### ✅ Write Zones - Designer Territory
+- **UI Presentation Layer**: `apps/web/src/**/*.vue` (strictly `<template>` and `<style>` blocks only).
+- **Localization**: `apps/web/src/i18n/locales/` (only for adding UI-related keys).
+- **Design Docs**: `docs/design/` or `Design-*.md` in the project root.
+
+## 3. Logic Preservation Protocol
+- **Script Isolation**: Never modify the `<script>` block of `.vue` files, including any code related to API calls, data models, state machines, or complex business logic.
+- **Error Handling**: Do not attempt to guess or fix TypeScript or Linter errors.
+- **Technical Debt Isolation**: If a UI requirement depends on unimplemented logic, **do not implement it yourself**. You must:
+  1. Mark it in the code with `<!-- [UX_DEBT]: Pending logic implementation -->`.
+  2. Document the technical requirement in the delivery notes for the programmer to handle.
+
+## 4. Delivery Standards
+- **Semantic Decoupling**: Do not use specific business module names as unique identifiers in the skill library or delivery documents. Use abstract patterns (e.g., `Complex Form`, `Data Grid`).
+- **Atomic Commits**: Commit messages must start with `style(ui):` or `docs(design):`. Never mix style and logic changes in a single commit.
+- **No Merging**: Never run `git merge` or `git rebase`. If there are conflicts, stop and prompt the user to resolve them manually.
+
+## 5. Activation Protocol
+1. **Trigger Validation**: Only apply when the prompt includes "Lazy Skill".
+2. **Standards First**: Prioritize internal design tokens (Foundations) and reference modules.
 3. **Architecture Choice**:
-   - Foundations & Single-Column: [references/01-spatial-architecture-and-container-rules.md](references/01-spatial-architecture-and-container-rules.md)
-   - Navigation & High-Density Entry: [references/03-high-density-data-entry-patterns.md](references/03-high-density-data-entry-patterns.md)
-   - Master-Detail Layout: [references/05-master-detail-layout-framework.md](references/05-master-detail-layout-framework.md)
-   - Support Refs: 00 (Workflow), 02 (Reduction), 04 (Feedback).
+   - Base Standards & Single-column: [references/01-spatial-architecture-and-container-rules.md](references/01-spatial-architecture-and-container-rules.md)
+   - Nav Optimization & High-density Entry: [references/03-high-density-data-entry-patterns.md](references/03-high-density-data-entry-patterns.md)
+   - Two-column (Master-Detail): [references/05-master-detail-layout-framework.md](references/05-master-detail-layout-framework.md)
+   - Secondary References: 00 (Flow), 02 (Reduction), 04 (Feedback).
 
-## Execution Loop
-Follow these steps:
-1. Log thinking process (`<think>`)
-2. Confirm foundational styles
-3. Propose architectural changes
-4. Deliver pixel-perfect code
+## 6. Interaction Loop
+1. **Analyze Requirements**: Identify UI patterns rather than business meanings.
+2. **Docs First**: Plan HTML structural changes in `Design.md`.
+3. **Restricted Injection**: Modify only templates and styles while keeping script logic intact.
+4. **Debt Registration**: Export a list of technical requirements that cannot be independently completed by the Designer Agent.

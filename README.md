@@ -1,53 +1,43 @@
-# UI/UX Redesign Lazy Skill
+# UI/UX redesign lazy skill
 
-![](https://img.shields.io/badge/version-v0.1.0--alpha-orange)
-![](https://img.shields.io/badge/license-Unlicense-blue)
-![](https://img.shields.io/github/stars/otakugard/ui-ux-redesign-lazy-skill-en?style=social)
-![](https://img.shields.io/github/forks/otakugard/ui-ux-redesign-lazy-skill-en?style=social)
-![](https://img.shields.io/github/last-commit/otakugard/ui-ux-redesign-lazy-skill-en?color=green)
-![](https://img.shields.io/github/issues/otakugard/ui-ux-redesign-lazy-skill-en?color=yellow)
+B2B software often gets messy when there are too many nested layers or cluttered forms. This is a set of rules for AI agents. It helps them build dense enterprise interfaces that stay clean and don't interfere with your underlying code.
 
-B2B SaaS interfaces often collapse under their own complexity—deep nesting, horizontal sprawl, and noisy forms. This toolkit is a disciplined protocol for AI Agents to build high-density enterprise UIs that actually work. 
+The goal is to provide high-quality visual updates while keeping the AI away from your business logic.
 
-It moves away from "generic UX" and towards a stoic, architect-grade design system.
+**Real-world usage**: This project handles the UI for [Memoh](https://github.com/memohai/Memoh). (This toolkit is an independent resource; not an official endorsement by the project.)
 
-**Real-World Tested**: This UI/UX workflow engine is currently powering the production interface of [Memoh](https://github.com/memohai/Memoh). (This toolkit is an independent resource; not an official endorsement by the project.)
+## Features
 
-## Key Features
+- **Layout control**: We use fixed breakpoints and 1px borders instead of shadows to manage space.
+- **Hierarchy reduction**: We flatten deep navigation levels using drill-downs and accordions.
+- **Dense inputs**: Compact form standards make data entry more efficient.
+- **Logic isolation**: Strict boundaries prevent the AI from modifying backend code or state management.
+- **Automatic docs**: Your design documentation stays updated as the UI changes.
 
-- **Spatial Constraint**: No more fluid stretching. We lock layouts to tight breakpoints, kill shadows, and use 1px borders with tonal shifts to create depth.
-- **Hierarchy Reduction**: We flatten L4+ nested systems using immersive drill-downs and mutex accordions to recover horizontal space.
-- **High-Density Inputs**: A "borderless-until-hover" paradigm that makes massive configuration sets breathable.
-- **Dual-Model Relay**: Includes a script to automatically route Gemini CLI "Thinking" phases to Pro and "Execution" phases to Flash, cutting quota usage without sacrificing quality.
+## The workflow
 
-## The Workflow
+The agent follows a specific process to avoid making assumptions:
 
-We don't let the AI guess. It follows a strict feedback loop:
-
-1. **Alignment (Phase 0)**: The agent stops and asks for your wireframes and the number of feedback rounds you want.
-2. **Convergence (Phases 1-R)**: From macro architecture to micro atoms. Each round presents 10+ decision points with pros, cons, and expert recommendations.
-3. **Audit (Phase R+1)**: A final self-check to ensure zero placeholders and total compliance with design tokens.
+1. **Setup**: The agent asks for your requirements and wireframes before it writes any code.
+2. **Review rounds**: You guide the development from the layout level down to individual buttons.
+3. **Audit**: A final check ensures there are no placeholders or technical issues left behind.
 
 ## Protocols
-- `01-Spatial Architecture`: Borders, typography, and container rules.
-- `02-Hierarchy Optimization`: Flattening nested navigation.
-- `03-Data Entry Patterns`: Minimalist controller standards.
-- `04-Diagnostic Feedback`: Clean logs and async state rendering.
-- `05-Master-Detail Framework`: Scale-locked dual-column layouts.
+- `01-Spatial standards`: Rules for fonts, borders, and containers.
+- `02-Navigation`: Guidelines for simplifying complex menus.
+- `03-Data entry`: Standards for buttons and form fields.
+- `04-Feedback`: How to display errors and loading states.
+- `05-Master-detail`: Frameworks for two-column views.
 
 ## Usage
 
-**Prerequisite**: This toolkit is built for **shadcn/ui**. You'll need it set up in your project for these patterns to work.
+This requires **shadcn/ui** and **Tailwind CSS**.
 
 1. Add this folder to your Gemini CLI skills.
-2. Trigger it in Plan Mode:
+2. Use this phrase to start:
    ```bash
-   gemini --plan "Start Lazy Redesign Skill"
-   ```
-3. Enable auto-routing to save quota:
-   ```bash
-   ./scripts/setup-quota-routing.py
+   gemini "Apply Lazy Skill to my current page"
    ```
 
 ## License
-Public domain ([The Unlicense](LICENSE)). No strings attached.
+Public domain ([The Unlicense](LICENSE)).
